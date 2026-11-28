@@ -12,9 +12,12 @@ This code provides an interactive interface for playing with this illusion.
 ![screenshot](/dualaxis.gif)
 
 ## License
-The code in this repository is licensed under GPL-2.0.
+- **Artwork** (the illusion GIF, images and animations): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to use for any purpose, including commercial, with credit.
+- **Source code**: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). Free for personal, research and educational use. Commercial use of the code requires permission.
 
-The Dual Axis Illusion GIF and artwork are © Frank Force and licensed
-under CC BY-NC-SA 4.0. They may be shared for non-commercial purposes,
-such as explaining the illusion, with credit. Commercial use, including
-use in logos or branding, requires permission.
+See [LICENSE](LICENSE) for details.
+
+## How to cite
+Dual Axis Illusion by Frank Force, First Place, Best Illusion of the Year
+Contest 2019. Licensed under CC BY 4.0.
+https://github.com/KilledByAPixel/Dual-Axis-Illusion
